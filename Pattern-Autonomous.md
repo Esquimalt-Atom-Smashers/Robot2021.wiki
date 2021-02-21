@@ -1,12 +1,15 @@
-# Navigate
+# About
 
+Jump to: [How it works](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/Pattern-Autonomous/#how-it-works)  
 Jump to: [How to use it](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/Pattern-Autonomous/#how-to-use-it)
-
-## How it works
 
 The [PatternAutonomous.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/autonomous/PatternAutonomous.java) class is a robot component. This means it extends the [ComponentBase.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/ComponentBase.java) class.
 
-In its constructor, it takes a vararg array of [Instruction](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/autonomous/Instruction.java) objects:
+It should be used to set a specific path for the robot by inputting a set of instructions in its constructor.
+
+## How it works
+
+In the class' constructor, it takes a vararg array of [Instruction](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/autonomous/Instruction.java) objects:
 ```java
 public PatternAutonomous(Robot bot, Instruction... defaultInstructions) { ... }
 ```
