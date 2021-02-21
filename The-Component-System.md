@@ -1,7 +1,11 @@
-# Navigation
+
+# About
 Jump to: [What is a component?](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/The-Component-System#how-does-it-work)  
 Jump to: [Adding a component to the robot](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/The-Component-System#adding-a-component-to-the-robot)  
 Jump to: [Creating a new component](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/The-Component-System#creating-a-new-component)
+
+### What is a component?
+A component--in this case--is any class which extends [ComponentBase.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/ComponentBase.java). These components get attached to a robot after the robot's creation. The ComponentBase class contains methods which get called whenever their corresponding methods get called on the component's robot.
 # How does it work?
 
 Instead of putting tons of code into the [Robot.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/Robot.java) file, we simply add components to the robot after creation.  For the robot to accept something as a component it must extend the [ComponentBase.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/ComponentBase.java) class. This class has a bunch of methods that correspond to methods in Robot.java. When these methods are called on the robot, they get called on all the robot's components.
