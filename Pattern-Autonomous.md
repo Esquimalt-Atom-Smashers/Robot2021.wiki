@@ -24,7 +24,7 @@ private double rotateAmount = 0;
 private int waitAfter = 0;
 ```
 
-This class overrides the teleopPeriodic method in the ComponentBase.java class. Here it begins by checking if no `currentInstruction` is set and if there are more instructions in the `instructions` ArrayList, if we are all out of instructions we stop the method:
+This class overrides the teleopPeriodic method in the ComponentBase.java class. Here it begins by checking if no `currentInstruction` is set and if there are more instructions in the `instructions` ArrayList. If we are all out of instructions we stop the method:
 ```java
 if (currentInstruction == null && instructions.size() > 0) { ... } else if (currentInstruction == null) { return; }
 ```
