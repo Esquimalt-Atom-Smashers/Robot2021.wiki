@@ -1,4 +1,4 @@
-# Pattern Autonomous
+# Navigate
 
 Jump to: [How to use it](https://github.com/Esquimalt-Atom-Smashers/Robot2021/wiki/Pattern-Autonomous/#how-to-use-it)
 
