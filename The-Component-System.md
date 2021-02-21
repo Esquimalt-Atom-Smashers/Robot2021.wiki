@@ -47,7 +47,7 @@ public static void main(String... args)  {
 	});
 }
 ```
-If we want to add a component to the robot we should do so where the comment "Add components here" is. Let's say we have a class called CLPComponent which extends the [ComponentBase.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/ComponentBase.java) class.  
+If we want to add a component to the robot we should do so at the location of the "Add components here" comment. Let's say we have a class called CLPComponent which extends the [ComponentBase.java](https://github.com/Esquimalt-Atom-Smashers/Robot2021/blob/master/src/main/java/frc/robot/ComponentBase.java) class.  
 If we wanted to add that component to the robot we would replace: "Add component here" with `robot.addComponent(new CLPComponent(robot));` the result would be:
 ```java
 RobotBase.startRobot(() -> {
